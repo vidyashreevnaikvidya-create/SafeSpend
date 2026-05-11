@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_hunter_dark">
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:orientation="vertical"
+      android:padding="22dp">
+
+    <TextView
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:gravity="center_vertical"
+        android:text="← Back"
+        android:textColor="#A8C7FF"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/cormorant_garamond"
+        android:text="Subscription Hunter"
+        android:textColor="#FFFFFF"
+        android:textSize="42sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Arcade mode for finding wallet leaks."
+        android:textColor="#91A4C7"
+        android:textSize="15sp" />
+
+    <LinearLayout
+        android:id="@+id/layoutIntro"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+      <TextView
+          android:layout_width="120dp"
+          android:layout_height="120dp"
+          android:background="@drawable/bg_hunter_orb"
+          android:gravity="center"
+          android:text="🎯"
+          android:textSize="52sp" />
+
+      <TextView
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="28dp"
+          android:gravity="center"
+          android:text="Your wallet is leaking."
+          android:textColor="#FFFFFF"
+          android:textSize="28sp"
+          android:textStyle="bold" />
+
+      <TextView
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="10dp"
+          android:gravity="center"
+          android:lineSpacingExtra="4dp"
+          android:text="Cancel wasteful subscriptions. Keep the useful ones. Unlock a reward spin."
+          android:textColor="#91A4C7"
+          android:textSize="15sp" />
+
+      <TextView
+          android:id="@+id/btnStart"
+          android:layout_width="match_parent"
+          android:layout_height="58dp"
+          android:layout_marginTop="34dp"
+          android:background="@drawable/bg_hunter_button"
+          android:gravity="center"
+          android:text="Start Hunt"
+          android:textColor="#071426"
+          android:textSize="17sp"
+          android:textStyle="bold" />
+
+      <TextView
+          android:id="@+id/btnRoulette"
+          android:layout_width="match_parent"
+          android:layout_height="56dp"
+          android:layout_marginTop="14dp"
+          android:background="@drawable/bg_hunter_roulette"
+          android:gravity="center"
+          android:text="Spin Subscription Roulette 🎲"
+          android:textColor="#FFFFFF"
+          android:textSize="16sp"
+          android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutGame"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+      <TextView
+          android:id="@+id/tvProgress"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="24dp"
+          android:text="1 / 6"
+          android:textColor="#A8C7FF"
+          android:textSize="14sp"
+          android:textStyle="bold" />
+
+      <ProgressBar
+          android:id="@+id/progressHunter"
+          style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+          android:layout_width="match_parent"
+          android:layout_height="8dp"
+          android:layout_marginTop="10dp"
+          android:max="100"
+          android:progress="10"
+          android:progressDrawable="@drawable/progress_hunter_blue" />
+
+      <com.google.android.material.card.MaterialCardView
+          android:id="@+id/cardSubscription"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="34dp"
+          app:cardBackgroundColor="#10284A"
+          app:cardCornerRadius="34dp"
+          app:cardElevation="18dp"
+          app:strokeColor="#1B65D8"
+          app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="26dp">
+
+          <TextView
+              android:id="@+id/tvSubCycle"
+              android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:background="@drawable/bg_hunter_chip"
+              android:paddingStart="14dp"
+              android:paddingTop="7dp"
+              android:paddingEnd="14dp"
+              android:paddingBottom="7dp"
+              android:text="Monthly"
+              android:textColor="#A8C7FF"
+              android:textSize="12sp"
+              android:textStyle="bold" />
+
+          <TextView
+              android:id="@+id/tvSubName"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:layout_marginTop="22dp"
+              android:text="Netflix Premium"
+              android:textColor="#FFFFFF"
+              android:textSize="31sp"
+              android:textStyle="bold" />
+
+          <TextView
+              android:id="@+id/tvSubCategory"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:layout_marginTop="4dp"
+              android:text="Entertainment"
+              android:textColor="#91A4C7"
+              android:textSize="15sp" />
+
+          <TextView
+              android:id="@+id/tvSubAmount"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:layout_marginTop="28dp"
+              android:fontFamily="@font/cormorant_garamond"
+              android:text="₹649 / month"
+              android:textColor="#78F0C5"
+              android:textSize="52sp"
+              android:textStyle="bold" />
+
+          <TextView
+              android:id="@+id/tvSubRoast"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content"
+              android:layout_marginTop="16dp"
+              android:lineSpacingExtra="4dp"
+              android:text="Too many screens. Too little budget."
+              android:textColor="#D4E2FF"
+              android:textSize="15sp" />
+
+        </LinearLayout>
+
+      </com.google.android.material.card.MaterialCardView>
+
+      <TextView
+          android:id="@+id/tvReaction"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="20dp"
+          android:gravity="center"
+          android:text="Choose wisely."
+          android:textColor="#A8C7FF"
+          android:textSize="14sp"
+          android:textStyle="bold" />
+
+      <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="28dp"
+          android:orientation="horizontal"
+          android:weightSum="2">
+
+        <TextView
+            android:id="@+id/btnCancelSub"
+            android:layout_width="0dp"
+            android:layout_height="58dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_hunter_cancel"
+            android:gravity="center"
+            android:text="Cancel"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnKeepSub"
+            android:layout_width="0dp"
+            android:layout_height="58dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_hunter_keep"
+            android:gravity="center"
+            android:text="Keep"
+            android:textColor="#071426"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+      </LinearLayout>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/layoutResult"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+      <TextView
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Wallet saved"
+          android:textColor="#91A4C7"
+          android:textSize="15sp"
+          android:textStyle="bold" />
+
+      <TextView
+          android:id="@+id/tvSavedResult"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:fontFamily="@font/cormorant_garamond"
+          android:text="₹0 / month"
+          android:textColor="#78F0C5"
+          android:textSize="58sp"
+          android:textStyle="bold" />
+
+      <TextView
+          android:id="@+id/tvDefeatedResult"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="0 defeated · 0 kept"
+          android:textColor="#D4E2FF"
+          android:textSize="15sp" />
+
+      <TextView
+          android:id="@+id/tvRankResult"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="22dp"
+          android:background="@drawable/bg_hunter_chip"
+          android:paddingStart="18dp"
+          android:paddingTop="9dp"
+          android:paddingEnd="18dp"
+          android:paddingBottom="9dp"
+          android:text="Subscription Slayer"
+          android:textColor="#A8C7FF"
+          android:textSize="15sp"
+          android:textStyle="bold" />
+
+      <TextView
+          android:id="@+id/imgWheel"
+          android:layout_width="118dp"
+          android:layout_height="118dp"
+          android:layout_marginTop="34dp"
+          android:background="@drawable/bg_hunter_wheel"
+          android:gravity="center"
+          android:text="🎰"
+          android:textSize="48sp" />
+
+      <TextView
+          android:id="@+id/tvReward"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="20dp"
+          android:gravity="center"
+          android:text="Spin to unlock your reward"
+          android:textColor="#FFFFFF"
+          android:textSize="19sp"
+          android:textStyle="bold" />
+
+      <TextView
+          android:id="@+id/btnSpin"
+          android:layout_width="match_parent"
+          android:layout_height="56dp"
+          android:layout_marginTop="28dp"
+          android:background="@drawable/bg_hunter_button"
+          android:gravity="center"
+          android:text="Spin Reward"
+          android:textColor="#071426"
+          android:textSize="16sp"
+          android:textStyle="bold" />
+
+      <TextView
+          android:id="@+id/btnPlayAgain"
+          android:layout_width="match_parent"
+          android:layout_height="52dp"
+          android:layout_marginTop="12dp"
+          android:gravity="center"
+          android:text="Play again"
+          android:textColor="#A8C7FF"
+          android:textSize="15sp"
+          android:textStyle="bold" />
+
+    </LinearLayout>
+
+  </LinearLayout>
+
+</FrameLayout>

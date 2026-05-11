@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">SafeSpend</string>
+
+    <!-- Onboarding -->
+    <string name="ob_title_1">Money goes poof?\nNot anymore.</string>
+    <string name="ob_desc_1">Track every chai, cab, and “just one snack” before your wallet starts giving silent treatment.</string>
+
+    <string name="ob_title_2">Subscriptions are\nsneaky ninjas.</string>
+    <string name="ob_desc_2">Catch hidden recurring payments quietly stealing money in the background every month.</string>
+
+    <string name="ob_title_3">Save smarter.\nFlex harder.</string>
+    <string name="ob_desc_3">Create savings goals, track progress beautifully, and build your future one rupee at a time.</string>
+
+    <!-- Buttons -->
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+    <string name="get_started">Enter SafeSpend</string>
+
+    <!-- Payment -->
+    <string name="payment_gateway">Payment Gateway</string>
+
+    <string name="payment_status_format">
+        Payment status: %1$s · ₹%2$s
+    </string>
+
+    <string name="payment_toast_format">
+        WebView says: %1$s
+    </string>
+
+    <!-- Common -->
+    <string name="amount_rupee">₹%1$.0f</string>
+    <string name="percent_used">%1$d%% used</string>
+    <string name="add_expense">Add Expense</string>
+
+    <!-- Greetings -->
+    <string name="good_morning">morning money check</string>
+    <string name="good_afternoon">afternoon wallet audit</string>
+    <string name="good_evening">still alive, financially</string>
+
+    <string name="user_name">Money Ninja</string>
+
+    <!-- Dashboard Header -->
+    <string name="greeting_alive">still alive, financially</string>
+
+    <string name="cd_notifications">Notifications</string>
+    <string name="notif_count">3</string>
+
+    <string name="cd_settings">Settings</string>
+
+    <!-- Balance Card -->
+    <string name="label_total_spending">TOTAL SUFFERING THIS MONTH</string>
+
+    <string name="label_safe">✦ SAFE</string>
+    <string name="label_danger">⚠ DANGER</string>
+
+    <string name="total_spent_placeholder">₹12,400</string>
+
+    <string name="ai_insight_main">
+        You survived this month. Barely. Gold star for effort.
+    </string>
+
+    <!-- Balance Card Stats -->
+    <string name="label_highest_spend">HIGHEST SPEND</string>
+    <string name="highest_category_placeholder">🍕 Food</string>
+
+    <string name="label_vs_last_month">VS LAST MONTH</string>
+    <string name="month_delta_placeholder">↑ ₹2,100 more</string>
+
+    <string name="label_days_left">DAYS LEFT</string>
+    <string name="days_left_placeholder">11 days</string>
+
+    <string name="budget_percent_placeholder">62% of budget obliterated</string>
+    <string name="budget_remaining_placeholder">₹7,600 left</string>
+
+    <!-- Stat Strip -->
+    <string name="label_today">TODAY</string>
+    <string name="today_spend_placeholder">₹480</string>
+    <string name="today_txn_sub">3 txns, no regrets</string>
+
+    <string name="label_saved">SAVED</string>
+    <string name="monthly_saved_placeholder">₹3,200</string>
+    <string name="saved_sub">yes you\'re a hero</string>
+
+    <!-- Quick Actions -->
+    <string name="section_quick_actions">Quick actions</string>
+    <string name="action_customise">Customise</string>
+
+    <string name="cd_add_expense">Add expense</string>
+    <string name="action_add_expense">Add Expense</string>
+    <string name="action_add_expense_sub">Document the damage</string>
+
+    <string name="cd_transactions">Transactions</string>
+    <string name="action_transactions">Transactions</string>
+    <string name="action_transactions_sub">A timeline of mistakes</string>
+
+    <string name="cd_analytics">Analytics</string>
+    <string name="action_analytics">Analytics</string>
+    <string name="action_analytics_sub">Judge thyself with data</string>
+
+    <string name="cd_web_payment">Web payment</string>
+    <string name="action_web_payment">Web Payment</string>
+    <string name="action_web_payment_sub">Spend from the browser too</string>
+
+    <string name="cd_subscriptions">Subscriptions</string>
+    <string name="action_subscriptions">Subscriptions</string>
+    <string name="action_subscriptions_sub">The leaky tap in your wallet</string>
+
+    <string name="cd_split_bill">Split bill</string>
+    <string name="action_split_bill">Split Bill</string>
+    <string name="action_split_bill_sub">Make friends pay up</string>
+
+    <!-- AI Roast -->
+    <string name="label_ai_roast">✦ AI roast of the day</string>
+    <string name="action_new_roast">↻ New roast</string>
+
+    <string name="ai_roast_placeholder">
+        You spent more on food delivery than your gym membership. One of those is making you healthier. It\'s not the gym.
+    </string>
+
+    <string name="ai_roast_attribution">— Your money, judging you</string>
+
+    <!-- Subscription -->
+    <string name="label_subscription_watch">Subscription watch</string>
+    <string name="sub_alert_detail_placeholder">2 renewals lurking this week 👀</string>
+
+    <string name="action_view">View</string>
+
+    <!-- Savings Goal -->
+    <string name="label_savings_goal">🎯 Savings goal</string>
+
+    <string name="goal_eta_placeholder">~3 months away</string>
+
+    <string name="goal_name_placeholder">MacBook Pro (The Dream™)</string>
+
+    <string name="goal_amounts_placeholder">₹38,000 / ₹1,20,000</string>
+
+    <string name="goal_percent_placeholder">32%</string>
+
+    <string name="goal_note">
+        At this rate, you\'ll get there. Eventually. Maybe.
+    </string>
+
+    <!-- Categories -->
+    <string name="section_where_it_went">Where it all went</string>
+
+    <string name="action_full_breakdown">Full breakdown</string>
+
+    <string name="cat_food">Food &amp; Delivery</string>
+    <string name="cat_food_amount_placeholder">₹4,800</string>
+
+    <string name="cat_transport">Transport</string>
+    <string name="cat_transport_amount_placeholder">₹2,100</string>
+
+    <string name="cat_shopping">Shopping (oops)</string>
+    <string name="cat_shopping_amount_placeholder">₹3,100</string>
+
+    <!-- Recent -->
+    <string name="section_recent_transactions">Recent transactions</string>
+
+    <string name="action_see_all">See all</string>
+
+    <!-- Weekly Mood -->
+    <string name="label_weekly_vibe">Weekly vibe check</string>
+
+    <string name="weekly_mood_headline_placeholder">
+        Reckless but charming
+    </string>
+
+    <string name="weekly_mood_sub_placeholder">
+        You spent ₹980 in a single afternoon on things you described as necessary investments.
+    </string>
+
+    <!-- Days -->
+    <string name="day_monday">M</string>
+    <string name="day_tuesday">T</string>
+    <string name="day_wednesday">W</string>
+    <string name="day_thursday">T</string>
+    <string name="day_friday">F</string>
+    <string name="day_saturday">S</string>
+    <string name="day_sunday">S</string>
+
+    <!-- Mood -->
+    <string name="mood_chill">Chill</string>
+    <string name="mood_medium">Medium chaos</string>
+    <string name="mood_high">Send help</string>
+
+    <!-- Footer -->
+    <string name="footer_motivational">
+        You\'re doing great.\nFinancially questionable, but great.
+    </string>
+
+</resources>

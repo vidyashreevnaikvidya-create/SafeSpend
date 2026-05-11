@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="cream_bg">#FFF8F0</color>
+    <color name="cream_surface">#FFFCF7</color>
+    <color name="cream_card">#FFFFFF</color>
+
+    <color name="gold_accent">#D8A44A</color>
+    <color name="golden_primary">#C8922A</color>
+    <color name="golden_light">#E8B84B</color>
+    <color name="golden_soft">#F5D78E</color>
+    <color name="golden_tint">#FEF3D7</color>
+
+    <color name="text_primary">#2C1E0F</color>
+    <color name="text_secondary">#7A5C3C</color>
+    <color name="text_hint">#A9876B</color>
+
+    <color name="dot_active">#D8A44A</color>
+    <color name="dot_inactive">#55D8A44A</color>
+
+    <color name="btn_bg">#B83246</color>
+    <color name="btn_text">#FFFFFF</color>
+    <color name="btn_ripple">#D8A44A</color>
+
+    <color name="skip_text">#7A5C3C</color>
+
+    <color name="luxury_red">#B83246</color>
+    <color name="luxury_red_dark">#8B1E2D</color>
+    <color name="danger_red">#FF4D5E</color>
+
+    <color name="gold_light">#F3D29A</color>
+    <color name="gold_soft">#AA8450</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+</resources>

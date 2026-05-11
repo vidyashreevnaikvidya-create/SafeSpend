@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cream_bg"
+    android:paddingStart="26dp"
+    android:paddingEnd="26dp"
+    android:paddingTop="56dp"
+    android:paddingBottom="24dp">
+
+    <FrameLayout
+        android:id="@+id/heroCard"
+        android:layout_width="0dp"
+        android:layout_height="330dp"
+        android:background="@drawable/bg_onboarding_hero_card"
+        android:elevation="8dp"
+        android:padding="22dp"
+        app:layout_constraintBottom_toTopOf="@id/tvTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_max="340dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <View
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="-52dp"
+            android:layout_marginEnd="-56dp"
+            android:alpha="0.22"
+            android:background="@drawable/circle_filled_golden" />
+
+        <View
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:layout_gravity="bottom|start"
+            android:layout_marginStart="-42dp"
+            android:layout_marginBottom="-44dp"
+            android:alpha="0.18"
+            android:background="@drawable/circle_filled_golden" />
+
+        <FrameLayout
+            android:id="@+id/iconBubble"
+            android:layout_width="118dp"
+            android:layout_height="118dp"
+            android:layout_gravity="center"
+            android:background="@drawable/bg_onboarding_icon_bubble"
+            android:elevation="12dp">
+
+            <ImageView
+                android:id="@+id/ivIllustration"
+                android:layout_width="66dp"
+                android:layout_height="66dp"
+                android:layout_gravity="center"
+                android:contentDescription="Slide illustration"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_wallet" />
+
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center_horizontal"
+            android:background="@drawable/bg_onboarding_pill"
+            android:fontFamily="@font/dm_sans"
+            android:paddingStart="16dp"
+            android:paddingTop="7dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="7dp"
+            android:text="No more wallet mysteries"
+            android:textColor="@color/luxury_red_dark"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="34dp"
+        android:fontFamily="@font/cormorant_garamond"
+        android:letterSpacing="-0.015"
+        android:lineSpacingExtra="-4dp"
+        android:text="Money goes poof?\nNot anymore."
+        android:textColor="@color/text_primary"
+        android:textSize="39sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/heroCard" />
+
+    <View
+        android:id="@+id/titleAccent"
+        android:layout_width="58dp"
+        android:layout_height="4dp"
+        android:layout_marginTop="14dp"
+        android:background="@color/luxury_red"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle" />
+
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="@font/dm_sans"
+        android:lineSpacingExtra="6dp"
+        android:text="Track every chai, cab, and “just one snack” before your wallet starts giving silent treatment."
+        android:textColor="@color/text_secondary"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/titleAccent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,71 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="SafeSpend" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:fontFamily">@font/dm_sans</item>
+        <item name="fontFamily">@font/dm_sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@color/cream_bg</item>
+        <item name="android:navigationBarColor">@color/cream_bg</item>
+        <item name="colorPrimary">@color/luxury_red</item>
+        <item name="colorSecondary">@color/golden_primary</item>
+        <item name="colorAccent">@color/golden_primary</item>
+        <item name="colorSurface">@color/cream_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+    </style>
+
+    <style name="Base.Theme.SafeSpend" parent="SafeSpend" />
+
+    <style name="Theme.SafeSpend" parent="Base.Theme.SafeSpend" />
+
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="SafeSpend.BottomNav">
+        <item name="android:color">#FFF1D6</item>
+        <item name="android:width">56dp</item>
+        <item name="android:height">34dp</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+
+    <style name="SafeSpend.BottomNav.Text">
+        <item name="android:fontFamily">@font/dm_sans</item>
+        <item name="fontFamily">@font/dm_sans</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SafeSpend.BottomNav.ActiveIndicator">
+        <item name="android:color">#FFF1D6</item>
+        <item name="android:width">56dp</item>
+        <item name="android:height">34dp</item>
+        <item name="cornerRadius">18dp</item>
+    </style>
+
+    <style name="SafeSpend.BottomNav.Text.Active">
+        <item name="android:fontFamily">@font/dm_sans</item>
+        <item name="fontFamily">@font/dm_sans</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="SafeSpend.BottomNav.Text.Inactive">
+        <item name="android:fontFamily">@font/dm_sans</item>
+        <item name="fontFamily">@font/dm_sans</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="BottomNavText">
+        <item name="android:textSize">10sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+</resources>
